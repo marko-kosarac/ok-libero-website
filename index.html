@@ -329,114 +329,124 @@
 
 <section class="section section--tight-bottom">
   <div class="section-head reveal">
-    <h2>Tabela tekuće sezone 2026/2027 — Prva liga RS (seniorke)</h2>
+    <h2>Tabela tekuće sezone 2026/2027</h2>
     <div class="section-title"></div>
   </div>
-  <div class="matches-box matches-box-embed matches-box-embed--standings">
-    <iframe
+
+  <div class="match-tabs" role="tablist" aria-label="Izbor tabele">
+    <button type="button" class="match-tab is-active" role="tab" id="tab-tabela-seniorke"
+            aria-selected="true" aria-controls="panel-tabela-seniorke">Seniorke</button>
+    <button type="button" class="match-tab" role="tab" id="tab-tabela-pionirke"
+            aria-selected="false" aria-controls="panel-tabela-pionirke">Pionirke</button>
+  </div>
+
+  <!-- SENIORKE -->
+  <div class="match-panel is-active" id="panel-tabela-seniorke" role="tabpanel" aria-labelledby="tab-tabela-seniorke">
+    <p class="standings-caption">Prva liga RS (seniorke)</p>
+    <div class="matches-box matches-box-embed matches-box-embed--standings">
+      <iframe
         src="https://sportdc.net/embed/standings/6584"
         title="Tabela Prve lige RS"
         width="100%"
         height="600"
         style="width: 100%; height: 600px; border: 0;"
-    ></iframe>
-</div>
-</section>
-
-<section class="section">
-  <div class="section-head reveal">
-    <h2>Tabela tekuće sezone 2026/2027 — Pionirke (grupa 5)</h2>
-    <div class="section-title"></div>
+      ></iframe>
+    </div>
   </div>
 
-  <div class="standings-card">
-    <div class="standings-scroll">
-      <table class="standings-table">
-        <thead>
-          <tr>
-            <th class="col-pos">Poz</th>
-            <th class="col-team">Tim</th>
-            <th>Utak</th>
-            <th>Pob</th>
-            <th>Por</th>
-            <th>DS</th>
-            <th>IS</th>
-            <th>SR</th>
-            <th>Bod</th>
-          </tr>
-        </thead>
-        <tbody>
-  <tr>
-    <td class="col-pos"><span class="pos-badge">1</span></td>
-    <td class="col-team">
-      <span class="team-cell">
-        <img class="team-crest" src="images/crvena_zvijezda.webp" alt="ŽOK Crvena zvijezda">
-        <span>ŽOK Crvena zvijezda</span>
-      </span>
-    </td>
-    <td>8</td><td>8</td><td>0</td><td>24</td><td>3</td><td>21</td>
-    <td class="pts">23</td>
-  </tr>
-  <tr>
-    <td class="col-pos"><span class="pos-badge">2</span></td>
-    <td class="col-team">
-      <span class="team-cell">
-        <img class="team-crest" src="images/logo.jpg" alt="OK Libero">
-        <span>OK Libero</span>
-      </span>
-    </td>
-    <td>8</td><td>7</td><td>1</td><td>23</td><td>5</td><td>18</td>
-    <td class="pts">22</td>
-  </tr>
-  <tr>
-    <td class="col-pos"><span class="pos-badge">3</span></td>
-    <td class="col-team">
-      <span class="team-cell">
-        <img class="team-crest" src="images/rudar.webp" alt="OK Rudar">
-        <span>OK Rudar</span>
-      </span>
-    </td>
-    <td>8</td><td>3</td><td>5</td><td>12</td><td>16</td><td>-4</td>
-    <td class="pts">10</td>
-  </tr>
-  <tr>
-    <td class="col-pos"><span class="pos-badge">4</span></td>
-    <td class="col-team">
-      <span class="team-cell">
-        <img class="team-crest" src="images/radnik.webp" alt="ŽOK Radnik">
-        <span>ŽOK Radnik</span>
-      </span>
-    </td>
-    <td>8</td><td>3</td><td>5</td><td>10</td><td>17</td><td>-7</td>
-    <td class="pts">8</td>
-  </tr>
-  <tr>
-    <td class="col-pos"><span class="pos-badge">5</span></td>
-    <td class="col-team">
-      <span class="team-cell">
-        <img class="team-crest" src="images/bratunac.webp" alt="ŽOK Bratunac">
-        <span>ŽOK Bratunac</span>
-      </span>
-    </td>
-    <td>8</td><td>2</td><td>6</td><td>7</td><td>18</td><td>-11</td>
-    <td class="pts">6</td>
-  </tr>
-  <tr>
-    <td class="col-pos"><span class="pos-badge">6</span></td>
-    <td class="col-team">
-      <span class="team-cell">
-        <img class="team-crest" src="images/volej.jpg" alt="ŽOK Volej">
-        <span>ŽOK Volej</span>
-      </span>
-    </td>
-    <td>8</td><td>1</td><td>7</td><td>6</td><td>23</td><td>-17</td>
-    <td class="pts">3</td>
-  </tr>
-</tbody>
-      </table>
+  <!-- PIONIRKE -->
+  <div class="match-panel" id="panel-tabela-pionirke" role="tabpanel" aria-labelledby="tab-tabela-pionirke" hidden>
+    <p class="standings-caption">Pionirke (grupa 5)</p>
+    <div class="standings-card">
+      <div class="standings-scroll">
+        <table class="standings-table">
+          <thead>
+            <tr>
+              <th class="col-pos">Poz</th>
+              <th class="col-team">Tim</th>
+              <th>Utak</th>
+              <th>Pob</th>
+              <th>Por</th>
+              <th>DS</th>
+              <th>IS</th>
+              <th>SR</th>
+              <th>Bod</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-pos"><span class="pos-badge">1</span></td>
+              <td class="col-team">
+                <span class="team-cell">
+                  <img class="team-crest" src="images/crvena_zvijezda.webp" alt="ŽOK Crvena zvijezda">
+                  <span>ŽOK Crvena zvijezda</span>
+                </span>
+              </td>
+              <td>8</td><td>8</td><td>0</td><td>24</td><td>3</td><td>21</td>
+              <td class="pts">23</td>
+            </tr>
+            <tr>
+              <td class="col-pos"><span class="pos-badge">2</span></td>
+              <td class="col-team">
+                <span class="team-cell">
+                  <img class="team-crest" src="images/logo.jpg" alt="OK Libero">
+                  <span>OK Libero</span>
+                </span>
+              </td>
+              <td>8</td><td>7</td><td>1</td><td>23</td><td>5</td><td>18</td>
+              <td class="pts">22</td>
+            </tr>
+            <tr>
+              <td class="col-pos"><span class="pos-badge">3</span></td>
+              <td class="col-team">
+                <span class="team-cell">
+                  <img class="team-crest" src="images/rudar.webp" alt="OK Rudar">
+                  <span>OK Rudar</span>
+                </span>
+              </td>
+              <td>8</td><td>3</td><td>5</td><td>12</td><td>16</td><td>-4</td>
+              <td class="pts">10</td>
+            </tr>
+            <tr>
+              <td class="col-pos"><span class="pos-badge">4</span></td>
+              <td class="col-team">
+                <span class="team-cell">
+                  <img class="team-crest" src="images/radnik.webp" alt="ŽOK Radnik">
+                  <span>ŽOK Radnik</span>
+                </span>
+              </td>
+              <td>8</td><td>3</td><td>5</td><td>10</td><td>17</td><td>-7</td>
+              <td class="pts">8</td>
+            </tr>
+            <tr>
+              <td class="col-pos"><span class="pos-badge">5</span></td>
+              <td class="col-team">
+                <span class="team-cell">
+                  <img class="team-crest" src="images/bratunac.webp" alt="ŽOK Bratunac">
+                  <span>ŽOK Bratunac</span>
+                </span>
+              </td>
+              <td>8</td><td>2</td><td>6</td><td>7</td><td>18</td><td>-11</td>
+              <td class="pts">6</td>
+            </tr>
+            <tr>
+              <td class="col-pos"><span class="pos-badge">6</span></td>
+              <td class="col-team">
+                <span class="team-cell">
+                  <img class="team-crest" src="images/volej.jpg" alt="ŽOK Volej">
+                  <span>ŽOK Volej</span>
+                </span>
+              </td>
+              <td>8</td><td>1</td><td>7</td><td>6</td><td>23</td><td>-17</td>
+              <td class="pts">3</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </div>
 </section>
+
 
 <section class="section section--tight-top">
   <div class="section-head reveal">
