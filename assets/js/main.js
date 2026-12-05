@@ -95,3 +95,31 @@ function initScrollReveal() {
 
   items.forEach(function (el) { observer.observe(el); });
 }
+
+document.querySelectorAll('.match-tabs').forEach(function (tablist) {
+  var tabs = tablist.querySelectorAll('.match-tab');
+
+  function activate(tab) {
+    tabs.forEach(function (t) {
+      var selected = t === tab;
+      t.classList.toggle('is-active', selected);
+      t.setAttribute('aria-selected', selected);
+      var panel = document.getElementById('panel-' + t.dataset.tab);
+      panel.hidden = !selected;
+      panel.classList.toggle('is-active', selected);
+    });
+  }
+
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { activate(tab); });
+
+    // strelice lijevo/desno za tastaturu
+    tab.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        var next = tabs[(i + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length];
+        next.focus();
+        activate(next);
+      }
+    });
+  });
+});
