@@ -1317,12 +1317,16 @@ h3 {
   box-shadow: 0 16px 30px rgba(0,0,0,0.10);
 }
 
-.match-card--upcoming {
+.match-card--lose {
   border-top: 4px solid var(--crvena);
 }
 
-.match-card--result {
+.match-card--win {
   border-top: 4px solid #2E7D32;
+}
+
+.match-card--upcoming {
+  border-top: 4px solid #3a3c3b;
 }
 
 .match-card-top {
@@ -1359,6 +1363,11 @@ h3 {
 .match-status--win {
   background: #E8F5E9;
   color: #2E7D32;
+}
+
+.match-status--lose {
+  background: #E8F5E9;
+  color: #ff0000;
 }
 
 .match-teams {
