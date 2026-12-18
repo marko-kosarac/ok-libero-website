@@ -1455,7 +1455,11 @@ h3 {
   opacity: 0.6;
 }
 
-.match-score .match-score-win {
+.match-score-lose {
+  color: var(--crvena);
+}
+
+.match-score-win {
   color: #2E7D32;
 }
 
